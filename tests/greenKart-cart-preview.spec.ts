@@ -24,6 +24,7 @@ test.describe('GreenKart Core Shopping Flows', () => {
     await expect(cartItemLocator.first()).toBeVisible();
     const itemCount = await cartItemLocator.count();
     expect(itemCount).toBeGreaterThan(0);
+    //New changes for new branch
 
     // 5. Click the "PROCEED TO CHECKOUT" button and verify navigation.
     await page.locator('button:has-text("PROCEED TO CHECKOUT")').click();
